@@ -4,6 +4,7 @@ let oocl_detention = document.getElementById('oocl_detention')
 let sm_line_billing = document.getElementById('sm_line_billing')
 let one_line_billing = document.getElementById('one_line_billing')
 let one_line_detention = document.getElementById('one_line_detention')
+let yangming_billing = document.getElementById('yangming_billing')
 let hmm_detention = document.getElementById('hmm_detention')
 let hmm_detention2 = document.getElementById('hmm_detention2')
 let sml_bl = document.getElementById('sml_bl')
@@ -45,6 +46,9 @@ one_line_billing.addEventListener("click",()=>{
 })
 one_line_detention.addEventListener("click",()=>{
     window.open('https://ecomm.one-line.com/ecom/SPP_TRS_1120.do?menuId=TRS_100013&parentId=TRS_000001',"_blank")
+})
+yangming_billing.addEventListener("click",()=>{
+    window.open('https://eglobal.yangming.com/GBVENDOR_IPORTAL/',"_blank")
 })
 hmm_detention.addEventListener("click",()=>{
     window.open('https://www.hmm21.com/e-service/import/import/demdet/demdet.do',"_blank")
