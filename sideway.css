@@ -6,7 +6,7 @@
     width: 25vw;
     position: fixed;
     top: -20%;
-    left: -32vh;
+    left: -100vh;
     box-shadow: 0px 0px 0.2cm 3px var(--primary);
     transition: all 0.3s ease-in-out;
     display: flex;
@@ -15,7 +15,7 @@
     align-items: center;
     margin: 0;
     padding: 0;
-    transform: scale(20%) ;
+    transform: scale(5%) ;
     z-index: 999;
 
 }
