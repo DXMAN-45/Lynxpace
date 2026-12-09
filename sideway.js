@@ -14,6 +14,7 @@ let seatainer_offhire = document.getElementById('seatainer_offhire')
 let pw_offhire = document.getElementById('pw_offhire')
 let samsara = document.getElementById('samsara')
 let global = document.getElementById('global')
+let erld = document.getElementById('erld')
 
 
 extra_links_button.addEventListener('click',()=>{
@@ -71,5 +72,8 @@ seatainer_offhire.addEventListener("click",()=>{
 
 pw_offhire.addEventListener("click",()=>{
     window.open('https://containertracking.contrans.ca/',"_blank")
+})
+erld.addEventListener("click",()=>{
+    window.open('https://ianaerld.com/apps/home',"_blank")
 })
 
